@@ -1,0 +1,14 @@
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\bin\Debug\net8.0\Task 1.exe
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\bin\Debug\net8.0\Task 1.deps.json
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\bin\Debug\net8.0\Task 1.runtimeconfig.json
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\bin\Debug\net8.0\Task 1.dll
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\bin\Debug\net8.0\Task 1.pdb
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\obj\Debug\net8.0\Task 1.GeneratedMSBuildEditorConfig.editorconfig
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\obj\Debug\net8.0\Task 1.AssemblyInfoInputs.cache
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\obj\Debug\net8.0\Task 1.AssemblyInfo.cs
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\obj\Debug\net8.0\Task 1.csproj.CoreCompileInputs.cache
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\obj\Debug\net8.0\Task 1.dll
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\obj\Debug\net8.0\refint\Task 1.dll
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\obj\Debug\net8.0\Task 1.pdb
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\obj\Debug\net8.0\Task 1.genruntimeconfig.cache
+E:\3 курс\C#\Лабораторная работа №2\Task 1\Task 1\obj\Debug\net8.0\ref\Task 1.dll
