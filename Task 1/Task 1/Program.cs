@@ -4,90 +4,62 @@ class Program
 {
     static void Main()
     {
-        // Запрос размера массива у пользователя с ограничением
-        int size;
+        string input;
         do
         {
-            Console.Write("Введите размер массива (от 1 до 30): ");
-            string input = Console.ReadLine();
+            Console.Write("Введите целое положительное многозначное число: ");
+            input = Console.ReadLine();
+        } while (!IsValidInput(input));
 
-            // Проверка на корректность ввода
-            if (!int.TryParse(input, out size) || size > 30 || size <= 0)
-            {
-                Console.WriteLine("Некорректный ввод. Размер массива должен быть числом от 1 до 30.");
-            }
-        } while (size > 30 || size <= 0);
-
-        // Генерация массива случайных чисел
-        Random random = new Random();
-        int[] array = new int[size];
-        for (int i = 0; i < size; i++)
+        if (IsHappyNumber(input))
         {
-            array[i] = random.Next(-100, 101); // Случайные числа от -100 до 100
+            Console.WriteLine($"{input} - счастливое число.");
         }
-
-        // Вывод исходного массива
-        Console.WriteLine("Исходный массив:");
-        PrintArray(array);
-
-        // Поиск минимального и максимального элементов
-        int minIndex = 0, maxIndex = 0;
-        for (int i = 1; i < array.Length; i++)
+        else
         {
-            if (array[i] < array[minIndex])
-            {
-                minIndex = i;
-            }
-            if (array[i] > array[maxIndex])
-            {
-                maxIndex = i;
-            }
+            Console.WriteLine($"{input} - не счастливое число.");
         }
-
-        // Проверка, что минимальный элемент стоит раньше максимального
-        if (minIndex < maxIndex)
-        {
-            // Меняем местами минимальный и максимальный элементы
-            int temp = array[minIndex];
-            array[minIndex] = array[maxIndex];
-            array[maxIndex] = temp;
-        }
-
-        // Вывод измененного массива с окрашиванием
-        Console.WriteLine("Измененный массив:");
-        PrintColoredArray(array, minIndex, maxIndex);
     }
 
-    static void PrintArray(int[] array)
+    static bool IsHappyNumber(string number)
     {
-        for (int i = 0; i < array.Length; i++)
-        {
-            Console.Write($"{array[i],4} ");
-        }
-        Console.WriteLine();
+        int length = number.Length;
+        int mid = length / 2;
+
+        // Разделение числа на две половины
+        string leftPart = number.Substring(0, mid); // Левая часть
+        string rightPart = number.Substring(mid + (length % 2)); // Правая часть начинается сразу после средней цифры
+
+        // Вычисление суммы цифр
+        return SumOfDigits(leftPart) == SumOfDigits(rightPart);
     }
 
-    static void PrintColoredArray(int[] array, int minIndex, int maxIndex)
+    static bool IsValidInput(string input)
     {
-        for (int i = 0; i < array.Length; i++)
+        // Проверка на положительное целое число
+        return !string.IsNullOrEmpty(input) && IsPositiveInteger(input);
+    }
+
+    static bool IsPositiveInteger(string input)
+    {
+        foreach (char c in input)
         {
-            if (i == minIndex)
-            {
-                Console.ForegroundColor = ConsoleColor.Blue; // Синий цвет для минимального элемента
-                Console.Write($"{array[i],4} ");
-                Console.ResetColor();
-            }
-            else if (i == maxIndex)
-            {
-                Console.ForegroundColor = ConsoleColor.Red; // Красный цвет для максимального элемента
-                Console.Write($"{array[i],4} ");
-                Console.ResetColor();
-            }
-            else
-            {
-                Console.Write($"{array[i],4} ");
-            }
+            if (!char.IsDigit(c)) // Проверка, состоит ли строка только из цифр
+                return false;
         }
-        Console.WriteLine();
+
+        return input.Length > 0 && input[0] != '0'; // Проверка, что строка не пустая и не начинается с '0'
+    }
+
+    static int SumOfDigits(string part)
+    {
+        int sum = 0;
+
+        foreach (char digit in part)
+        {
+            sum += digit - '0'; // Преобразование символа в соответствующее число
+        }
+
+        return sum;
     }
 }

@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\3 \u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u21162\\Task 2\\",
+  "WorkspaceRootPath": "E:\\3 \u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u21163\\Task 2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E5E66CC0-2431-44DF-AE5E-8AC935DFF2DF}|Task 2\\Task 2.csproj|e:\\3 \u043A\u0443\u0440\u0441\\c#\\\u043B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u21162\\task 2\\task 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E5E66CC0-2431-44DF-AE5E-8AC935DFF2DF}|Task 2\\Task 2.csproj|solutionrelative:task 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2ACF8833-7BF9-4D34-8E63-F614C440A840}|Task 2\\Task 2.csproj|e:\\3 \u043A\u0443\u0440\u0441\\c#\\\u043B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u21163\\task 2\\task 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ACF8833-7BF9-4D34-8E63-F614C440A840}|Task 2\\Task 2.csproj|solutionrelative:task 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,13 +20,13 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "E:\\3 \u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u21162\\Task 2\\Task 2\\Program.cs",
+              "DocumentMoniker": "E:\\3 \u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u21163\\Task 2\\Task 2\\Program.cs",
               "RelativeDocumentMoniker": "Task 2\\Program.cs",
-              "ToolTip": "E:\\3 \u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u21162\\Task 2\\Task 2\\Program.cs",
+              "ToolTip": "E:\\3 \u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u21163\\Task 2\\Task 2\\Program.cs",
               "RelativeToolTip": "Task 2\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEYAAAAAAAAA",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAwwFIAAAAFAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-09-24T14:28:22.948Z",
+              "WhenOpened": "2024-09-29T22:40:05.276Z",
               "EditorCaption": ""
             }
           ]

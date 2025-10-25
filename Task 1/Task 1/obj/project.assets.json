@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\3 курс\\C#\\Лабораторная работа №2\\Task 1\\Task 1\\Task 1.csproj",
+      "projectUniqueName": "E:\\3 курс\\C#\\Лабораторная работа №3\\Task 1\\Task 1\\Task 1.csproj",
       "projectName": "Task 1",
-      "projectPath": "E:\\3 курс\\C#\\Лабораторная работа №2\\Task 1\\Task 1\\Task 1.csproj",
+      "projectPath": "E:\\3 курс\\C#\\Лабораторная работа №3\\Task 1\\Task 1\\Task 1.csproj",
       "packagesPath": "C:\\Users\\329195-20\\.nuget\\packages\\",
-      "outputPath": "E:\\3 курс\\C#\\Лабораторная работа №2\\Task 1\\Task 1\\obj\\",
+      "outputPath": "E:\\3 курс\\C#\\Лабораторная работа №3\\Task 1\\Task 1\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\329195-20\\AppData\\Roaming\\NuGet\\NuGet.Config",

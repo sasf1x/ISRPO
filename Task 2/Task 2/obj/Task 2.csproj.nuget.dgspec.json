@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\3 курс\\C#\\Лабораторная работа №2\\Task 2\\Task 2\\Task 2.csproj": {}
+    "E:\\3 курс\\C#\\Лабораторная работа №3\\Task 2\\Task 2\\Task 2.csproj": {}
   },
   "projects": {
-    "E:\\3 курс\\C#\\Лабораторная работа №2\\Task 2\\Task 2\\Task 2.csproj": {
+    "E:\\3 курс\\C#\\Лабораторная работа №3\\Task 2\\Task 2\\Task 2.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\3 курс\\C#\\Лабораторная работа №2\\Task 2\\Task 2\\Task 2.csproj",
+        "projectUniqueName": "E:\\3 курс\\C#\\Лабораторная работа №3\\Task 2\\Task 2\\Task 2.csproj",
         "projectName": "Task 2",
-        "projectPath": "E:\\3 курс\\C#\\Лабораторная работа №2\\Task 2\\Task 2\\Task 2.csproj",
+        "projectPath": "E:\\3 курс\\C#\\Лабораторная работа №3\\Task 2\\Task 2\\Task 2.csproj",
         "packagesPath": "C:\\Users\\329195-20\\.nuget\\packages\\",
-        "outputPath": "E:\\3 курс\\C#\\Лабораторная работа №2\\Task 2\\Task 2\\obj\\",
+        "outputPath": "E:\\3 курс\\C#\\Лабораторная работа №3\\Task 2\\Task 2\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\329195-20\\AppData\\Roaming\\NuGet\\NuGet.Config",
