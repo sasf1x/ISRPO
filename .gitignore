@@ -1,0 +1,35 @@
+# Офисные документы
+*.vsdx
+*.docx
+*.xlsx
+*.pptx
+
+# Временные файлы
+*.tmp
+*.temp
+*.bak
+*~
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Папки
+/temp/
+/tmp/
+/backup/
+
+# Логи
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Build files
+/dist/
+/build/
